@@ -1,0 +1,88 @@
+skill,course,platform
+Python,Python for Everybody,Coursera
+Python,Complete Python Bootcamp,Udemy
+Python,CS50's Introduction to Programming with Python,edX
+
+Statistics,Statistics for Data Science,Udemy
+Statistics,Introduction to Statistics,Stanford Online
+Statistics,Statistics with Python,University of Michigan
+
+SQL,SQL for Data Science,Coursera
+SQL,The Complete SQL Bootcamp,Udemy
+SQL,Databases and SQL for Data Science,IBM
+
+Pandas,Data Analysis with Pandas,Coursera
+Pandas,Pandas for Data Science,Udemy
+
+NumPy,NumPy Fundamentals,Udemy
+NumPy,Scientific Computing with NumPy,Coursera
+
+Machine Learning,Machine Learning by Andrew Ng,Coursera
+Machine Learning,Applied Machine Learning in Python,Coursera
+Machine Learning,Machine Learning A-Z,Udemy
+
+Deep Learning,Deep Learning Specialization,Coursera
+Deep Learning,Practical Deep Learning for Coders,fast.ai
+Deep Learning,Deep Learning with TensorFlow,Udemy
+
+TensorFlow,TensorFlow Developer Certificate Course,Coursera
+TensorFlow,TensorFlow for Deep Learning,Udemy
+
+PyTorch,Deep Learning with PyTorch,Coursera
+PyTorch,PyTorch for Deep Learning,Udemy
+
+Computer Vision,Computer Vision Basics,Coursera
+Computer Vision,Deep Learning for Computer Vision,Udemy
+
+NLP,Natural Language Processing Specialization,Coursera
+NLP,NLP with Transformers,Hugging Face
+
+Data Visualization,Data Visualization with Python,Coursera
+Data Visualization,Data Visualization with Tableau,Udemy
+
+Feature Engineering,Feature Engineering for Machine Learning,Coursera
+
+Data Cleaning,Data Cleaning in Python,DataCamp
+
+Docker,Docker for Developers,Udemy
+Docker,Docker Essentials,IBM
+
+Kubernetes,Kubernetes for Developers,Udemy
+Kubernetes,Kubernetes Basics,Google Cloud
+
+MLOps,MLOps Fundamentals,Coursera
+MLOps,Machine Learning Engineering for Production,Coursera
+
+AWS,AWS Cloud Practitioner Essentials,AWS Training
+AWS,AWS Solutions Architect Associate,Udemy
+
+Azure,Microsoft Azure Fundamentals,Microsoft Learn
+
+Google Cloud,Google Cloud Fundamentals,Coursera
+
+Linux,Linux for Developers,Udemy
+Linux,Introduction to Linux,edX
+
+Java,Java Programming Masterclass,Udemy
+Java,Java Programming and Software Engineering Fundamentals,Duke
+
+REST APIs,REST API Design,Coursera
+
+Git,Git & GitHub Crash Course,Udemy
+Git,Version Control with Git,Coursera
+
+Debugging,Debugging Techniques for Developers,Udemy
+
+System Design,System Design Interview Prep,Educative
+
+Power BI,Microsoft Power BI Data Analyst,Coursera
+
+Tableau,Tableau Data Visualization,Udemy
+
+Excel,Excel Skills for Business,Coursera
+
+SEO,SEO Training Course,HubSpot
+
+Content Marketing,Content Marketing Certification,HubSpot
+
+Social Media Marketing,Social Media Marketing Specialization,Coursera

@@ -1,0 +1,9 @@
+career,required_skills,description
+Data Scientist,python statistics machine learning data analysis,"Works with data to build predictive models and insights."
+AI Engineer,python deep learning machine learning tensorflow,"Builds artificial intelligence systems and models."
+Web Developer,html css javascript react,"Builds websites and web applications."
+Cybersecurity Analyst,networking security linux ethical hacking,"Protects systems and networks from cyber attacks."
+Cloud Engineer,aws cloud docker kubernetes linux,"Manages cloud infrastructure and deployment."
+Software Developer,java python data structures algorithms,"Develops software applications and systems."
+Data Analyst,excel sql python data visualization,"Analyzes data to help companies make decisions."
+DevOps Engineer,linux docker kubernetes ci cd,"Automates software deployment and infrastructure."

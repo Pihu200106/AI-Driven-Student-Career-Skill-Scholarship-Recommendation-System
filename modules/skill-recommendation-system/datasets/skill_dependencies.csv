@@ -1,0 +1,15 @@
+skill,prerequisite
+
+Machine Learning,Python
+Machine Learning,Statistics
+Deep Learning,Machine Learning
+Computer Vision,Deep Learning
+NLP,Machine Learning
+Pandas,Python
+Data Visualization,Python
+SQL,Database Basics
+TensorFlow,Machine Learning
+PyTorch,Machine Learning
+MLOps,Machine Learning
+Docker,Linux
+Kubernetes,Docker

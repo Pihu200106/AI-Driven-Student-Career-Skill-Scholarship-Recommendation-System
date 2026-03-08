@@ -1,0 +1,21 @@
+skill,difficulty,weeks
+
+Python,Beginner,4
+Statistics,Beginner,3
+SQL,Beginner,2
+Pandas,Beginner,2
+Data Visualization,Beginner,2
+
+Machine Learning,Intermediate,6
+Feature Engineering,Intermediate,4
+Data Cleaning,Intermediate,3
+
+Deep Learning,Advanced,8
+TensorFlow,Advanced,6
+PyTorch,Advanced,6
+Computer Vision,Advanced,8
+NLP,Advanced,8
+
+Docker,Intermediate,4
+Kubernetes,Advanced,6
+MLOps,Advanced,8
